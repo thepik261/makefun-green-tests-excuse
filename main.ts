@@ -15,7 +15,7 @@ function main(): void {
   if (text.length < 1 || text.length > 140) {
     throw new Error(`excuse must be 1-140 characters, got ${text.length}`);
   }
-  if (/\n/.test(text)) {
+  if (/[\n\r]/.test(text)) {
     throw new Error("excuse must be a single line");
   }
   mkdirSync(dirname(outPath), { recursive: true });

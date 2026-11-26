@@ -6,7 +6,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
 
 const EXCUSE =
-  "All green - the tests only check that the code doesn't crash, and the code never gets far enough to try.";
+  "All green — the tests only check that nothing crashes, and the code never runs long enough to fail.";
 
 const outPath = process.env.ENTRY_OUTPUT ?? "/output/entry.txt";
 
